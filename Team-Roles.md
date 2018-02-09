@@ -1,5 +1,6 @@
-### Nicholas LaGrassa (nlagrassa)
-- Working on integrating the application's middleware with it's database as and when needed. And finally bring the application as a whole. Also, reviewing submitted code.
+### Nicholas LaGrassa (nlagrass)
+- Create backend infrastructure and integrate the application's middleware with database. 
+- Review code submissions.
 
 ### Aditya Kishan (akishan) & Ayoola Obi (ayoolaob)
 - Working on search algorithms and the core application itself, integration of the application with API's
