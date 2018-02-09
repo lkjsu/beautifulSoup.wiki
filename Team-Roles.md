@@ -2,7 +2,7 @@
 - Create backend infrastructure and integrate the application's middleware with database. 
 - Review code submissions.
 
-### Aditya Kishan (akishan) & Ayoola Obi (ayoolaob)
+### Aditya Kishan Ankaraboyana(akishan) & Ayoola Obi(ayoolaob)
 - Working on search algorithms and the core application itself, integration of the application with API's
 
 ### Yooil Suh (yoollsuh)
