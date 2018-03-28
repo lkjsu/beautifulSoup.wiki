@@ -16,7 +16,7 @@
 
 ## Pump 😠  
 
-* URL- `/Sad` 
+* URL- `/Pump` 
 * Method- `GET`
 * Error- `Cannot /GET`
 * Success- Authenticates users and Playlist is created
