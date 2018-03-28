@@ -2,7 +2,7 @@
 
 Jazz is a music application that lets the user choose how he/she is feeling (a mood) as soon as they enter the website, 
 and based on the mood selection a song playlist is generated. Using Spotify Developer API call the user will get 
-songs base off the selected Mood. The Application is writen in Express and React.
+songs based off the selected Mood. The Application is writen in Express and React.
 
 ## Use of two repositories | Two applications
 
