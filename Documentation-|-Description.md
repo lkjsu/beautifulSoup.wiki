@@ -6,7 +6,7 @@ songs based off the selected Mood. The Application is writen in Express and Reac
 
 ## Use of two repositories | Two applications
 
-For this project, we have two applications which interact with each other. One repository is beautifulSoup, the current repository which has the front-end application codebase. For it to be easier to do user authentication using a click of a button, we have a separate backend-server https://github.com/kishanankara/beautifulSoup-backend, which is required for the front end to render the playlists. The front end requests for an API which the backend listens to caters to.
+For this project, we have two applications which interact with each other. One repository is beautifulSoup, the current repository which has the front-end application codebase. For it to be easier to do user authentication using a click of a button, we have a separate backend-server https://github.com/kishanankara/beautifulSoup-backend, which is required for the front end to render the playlists. The front end requests for an API which the backend listens to and caters to.
 
 ## Front End | React Application
 
