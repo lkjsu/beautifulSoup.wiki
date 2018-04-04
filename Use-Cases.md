@@ -1,0 +1,3 @@
+Case 1:
+
+"Before I start this application, I need to make sure I have a Spotify account or a Facebook Account. As a user of the application in ( [https://upliftme.herokuapp.com] ) , I will choose a mood out of four moods that are displayed(i.e. 😃 😠 😞 😎 ), let's say I choose Happy. I should be redirected to the Spotify login page if I am not logged into Spotify already. Once I fill my credentials and hit LOG IN button, I should see a playlist generated with songs. These songs are Happy songs." 
