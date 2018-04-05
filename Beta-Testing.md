@@ -8,15 +8,17 @@
 **Testing Procedure**:
 * On the main/home page (https://upliftme.herokuapp.com/) locate the Spotify button on the top right corner. Click the button which appears as a white Spotify icon on the left and a text, which reads "Connect with Spotify," on the right in the white rectangle 
 * On the authorize-page, click the button, which apppear as a description that is "LOG IN TO SPOTIFY" in the green rectangle with fully rounded corner, is located below the description (Connect Test_upliftme to your Spotify account) and it directs to the Spotify log-in page and above the a description that is "SIGN UP FOR SPOTIFY" in the green rectangle with fully rounded corner
-* On the log-in page,
-..* The account is created with facebook : Click the button, which appears as description that is "LOG IN WITH FACEBOOK" in the blue rectangle with fully rouned corder, is located below the Spotify icon with a description that is "Spotify" on the top of the page
-..* The account is created with E-mail : Type the e-mail in the white rectangle bar below the a description that is "LOG IN WITH FACEBOOK" in the blue rectangle with fully rounded corner and type the password in the white rectangle bar below the e-mail bar. click log-in button which appears as a description that is "LOG IN" in green rectangle with fully rounded corner below the password bar. 
+* On the log-in page
+
+--- The account is created with facebook : Click the button, which appears as description that is "LOG IN WITH FACEBOOK" in the blue rectangle with fully rouned corder, is located below the Spotify icon with a description that is "Spotify" on the top of the page
+
+--- The account is created with E-mail : Type the e-mail in the white rectangle bar below the a description that is "LOG IN WITH FACEBOOK" in the blue rectangle with fully rounded corner and type the password in the white rectangle bar below the e-mail bar. click log-in button which appears as a description that is "LOG IN" in green rectangle with fully rounded corner below the password bar. 
 
 **Expected Outcome**: 
 * After following the testing procedure, it redirects to main/home page. It will not change anything for main/home page, but the application is connected with the Spotify and ready to use.
 
 
-### Use Case 2:
+### Use Case 2: testing similarity of songs to selected mood
 
 “As a person who wants to listen to music, I am on the homepage of the application MoodMatch. At this point I am already logged in using Connect with Spotify button on the top right corner of the page. I see a large text saying “MoodMatch” and a description about how I can get the music I want to listen to. I see a video of something like a concert in the background, and I see four moods Happy, Angry, Sad and Chill 😃 😠 😞 😎  in that order. I click a mood of my choice say for example “HAPPY” 😃 and wait for about 2 seconds when a page with a playlist of songs is displayed. I click the play button located in a player with a song name. This button is red in color and upon clicking it I hear a song that is HAPPY, either in terms of the lyrics of the song or the beat of the song.”
 
@@ -30,14 +32,12 @@ The target is to test that clicking a Mood button renders a playlist based on th
 
 On the homepage of the application I have verified that I am logged into Spotify using Connect with Spotify button. I now see a video of a concert playing in the background, and I see four mood buttons Happy, Angry, Sad and Chill 😃 😠 😞 😎 on the page. I also see a large text called “MoodMatch” and a description below it which says “Choose a mood and we will create a playlist that matches your mood.” Upon selecting the mood “HAPPY” I wait for two seconds and I am redirected to a page.
 
-**Outcome**:
+**Expected Outcome**:
 
 I followed the testing procedure and waited for two seconds and a new page is displayed. I see a playlist with about 10 songs and a logout button on the top right corner of the page. I choose a track on the playlist and see a red play button. I click this button and a song starts playing. This song is a “HAPPY” song which is the mood that I selected originally. 
 
 
-
-
-### Use case 3:
+### Use case 3: Testing the play button in the player
 
 "As a person who wants to play music, I followed the correct login procedures and selected a mood, lets say happy. At this point I see a playlist of about ten songs, I see a song at the top of the playlist.Tthis song is inside a player and in the player I see a red color play button. I will click the play button, which is a triangle with the pointy side facing right. I click on the play button, and I verifiy that the I want to play is playing by inscreasing the volume." 
 
