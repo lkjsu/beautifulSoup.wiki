@@ -42,6 +42,6 @@ I followed the testing procedure and waited for two seconds and a new page is di
 "As a person who wants to play music, I followed the correct login procedures and selected a mood, lets say happy. At this point I see a playlist of about ten songs, I see a song at the top of the playlist.Tthis song is inside a player and in the player I see a red color play button. I will click the play button, which is a triangle with the pointy side facing right. I click on the play button, and I verifiy that the I want to play is playing by inscreasing the volume." 
 
 
-###Use case 4:
+### Use case 4: Logging out of the Application.
 
 As a person who wants to logout of the web application, I am currectly in the webapge with avbout ten songs in a playlist, I see a logout button at the top right corner of the page. I click the logout button and wait for about 2 second. I am taken back to the homepage of the Web Application.
