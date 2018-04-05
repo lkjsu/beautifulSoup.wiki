@@ -6,7 +6,9 @@
 * The target is to test the process of connecting the application with the Spotify using the account that the user already has.
 
 **Testing Procedure**:
-* On the welcome page (https://upliftme.herokuapp.com/) locate the Spotify button on the top right corner. This will appear as a white Spotify icon on the left and a text, which is "Connect with Spotify," on the right in the white rectangle
+* On the welcome page (https://upliftme.herokuapp.com/) locate the Spotify button on the top right corner. click the button which appear as a white Spotify icon on the left and a text, which is "Connect with Spotify," on the right in the white rectangle
+* On the authorize-page, click the button, which apppear as a description that is "LOG IN TO SPOTIFY" in the green rectangle with fully rounded corner, is located below the description (Connect Test_upliftme to your Spotify account) and it directs to the Spotify log-in page and above the a description that is "SIGN UP FOR SPOTIFY" in the green rectangle with fully rounded corner
+* On the log-in page, 
 
 
 **Expected Outcome**: d
