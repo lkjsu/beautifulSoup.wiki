@@ -46,4 +46,4 @@ I followed the testing procedure and waited for two seconds and a new page is di
 
 ## Use Case 4: Logging out of the Application.
 
-"As a person who wants to logout of the web application, I am currectly in the webapge with avbout ten songs in a playlist, I see a logout button at the top right corner of the page. I click the logout button and wait for about 2 second. I am taken back to the homepage of the Web Application."
+"As a person who wants to logout of the web application, I am currectly in the webapge with about ten songs in a playlist, I see a logout button at the top right corner of the page. I click the logout button and wait for about 2 second. I am taken back to the homepage of the Web Application."
