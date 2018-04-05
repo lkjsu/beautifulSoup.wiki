@@ -14,7 +14,7 @@
 
 -The account is created with facebook : Click the button, which appears as description that is "LOG IN WITH FACEBOOK" in the blue rectangle with fully rouned corder, is located below the Spotify icon with a description that is "Spotify" on the top of the page
 
-- The account is created with E-mail : Type the e-mail in the white rectangle bar below the a description that is "LOG IN WITH FACEBOOK" in the blue rectangle with fully rounded corner and type the password in the white rectangle bar below the e-mail bar. click log-in button which appears as a description that is "LOG IN" in green rectangle with fully rounded corner below the password bar. 
+-The account is created with E-mail : Type the e-mail in the white rectangle bar below the a description that is "LOG IN WITH FACEBOOK" in the blue rectangle with fully rounded corner and type the password in the white rectangle bar below the e-mail bar. click log-in button which appears as a description that is "LOG IN" in green rectangle with fully rounded corner below the password bar. 
 
 **Expected Outcome**: 
 * After following the testing procedure, it redirects to main/home page. It will not change anything for main/home page, but the application is connected with the Spotify and ready to use.
