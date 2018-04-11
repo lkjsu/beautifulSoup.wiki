@@ -17,7 +17,7 @@
 2. The account is created with E-mail : Type the e-mail in the white rectangle bar below the a description that is "LOG IN WITH FACEBOOK" in the blue rectangle with fully rounded corner and type the password in the white rectangle bar below the e-mail bar. click log-in button which appears as a description that is "LOG IN" in green rectangle with fully rounded corner below the password bar. 
 
 **Expected Outcome**: 
-* After following the testing procedure, it redirects to main/home page. It will not change anything for main/home page, but the application is connected with the Spotify and ready to use.
+* After following the testing procedure, the following should happen - you clicked the 'Connect with Spotify' button after filling your login credentials, you should be redirected to the homepage you started from. It will not change anything for main/home page, but the application is connected with the Spotify and ready to use.
 
 
 ## Use Case 2: testing similarity of songs to selected mood
@@ -36,7 +36,7 @@ On the homepage of the application I have verified that I am logged into Spotify
 
 **Expected Outcome**:
 
-I followed the testing procedure and waited for two seconds and a new page is displayed. I see a playlist with about 10 songs and a logout button on the top right corner of the page. I choose a track on the playlist and see a red play button. I click this button and a song starts playing. This song is a “HAPPY” song which is the mood that I selected originally. 
+I followed the testing procedure and chose a Happy emoticon 😃 and waited for two seconds and a new page is displayed. I see a playlist with about 10 songs and a logout button on the top left corner of the page. I choose a track on the playlist and see a red play button. I click this button and a song starts playing. This song is a “HAPPY” song which is the mood that I selected originally. 
 
 
 ## Use Case 3: Testing the play button in the player
