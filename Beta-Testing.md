@@ -41,9 +41,9 @@ I followed the testing procedure and chose a 'Happy' emoticon 😃 and waited fo
 
 ## Use Case 3: Testing the play button in the player
 
-"As a person who wants to play music, I followed the correct login procedures and selected a mood, lets say happy. At this point I see a playlist of about ten songs, I see a song at the top of the playlist. This song is inside a player and in the player I see a red color play button. I will click the play button, which is a triangle with the pointy side facing right. I click on the play button, and I verifiy that the I want to play is playing by inscreasing the volume." 
+"As a person who wants to play music, I followed the correct login procedures and selected a mood, lets say happy. At this point I see a playlist of about ten songs, I see a song at the top of the playlist. This song is inside a player and in the player I see a red color play button. I will click the play button, which is a triangle with the pointy side facing right. I click on the play button, and I verifiy that the I want to play is playing." 
 
 
 ## Use Case 4: Logging out of the Application.
 
-"As a person who wants to logout of the web application, I am currectly in the webapge with about ten songs in a playlist, I see a logout button at the top right corner of the page. I click the logout button and wait for about 2 second. I am taken back to the homepage of the Web Application."
+"As a person who wants to logout of the web application, I am currectly in the webapge with about ten songs in a playlist, I see a logout button at the top left corner of the page. I click the logout button and wait for about 2 second. I am taken back to the homepage of the Web Application."
