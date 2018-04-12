@@ -41,7 +41,7 @@ I followed the testing procedure and chose a 'Happy' emoticon 😃 and waited fo
 
 ## Use Case 3: Testing the play button in the player
 
-"As a person who wants to play music, I followed the correct login procedures and selected a mood, lets say happy. At this point I see a playlist of about ten songs, I see a song at the top of the playlist.Tthis song is inside a player and in the player I see a red color play button. I will click the play button, which is a triangle with the pointy side facing right. I click on the play button, and I verifiy that the I want to play is playing by inscreasing the volume." 
+"As a person who wants to play music, I followed the correct login procedures and selected a mood, lets say happy. At this point I see a playlist of about ten songs, I see a song at the top of the playlist. This song is inside a player and in the player I see a red color play button. I will click the play button, which is a triangle with the pointy side facing right. I click on the play button, and I verifiy that the I want to play is playing by inscreasing the volume." 
 
 
 ## Use Case 4: Logging out of the Application.
