@@ -20,7 +20,7 @@
 * After following the testing procedure, the following should happen - I clicked the 'Connect with Spotify' button after filling my login credentials, I should be redirected to the main/home page I started from. It did not change anything for main/home page, but the application is connected with the Spotify.
 
 
-## Use Case 2: testing similarity of songs to selected mood
+## Use Case 2: Testing similarity of songs to selected mood
 
 “As a person who wants to listen to music, I am on the homepage of the application MoodMatch. At this point I am already logged in using Connect with Spotify button on the top right corner of the page. I see a large text saying “MoodMatch” and a description about how I can get the music I want to listen to. I see a video of something like a concert in the background, and I see four moods Happy, Angry, Sad and Chill 😃 😠 😞 😎  in that order. I click a mood of my choice say for example “HAPPY” 😃 and wait for about 2 seconds when a page with a playlist of songs is displayed. I click the play button located in a player with a song name. This button is red in color and upon clicking it I hear a song that is HAPPY, either in terms of the lyrics of the song or the beat of the song.”
 
